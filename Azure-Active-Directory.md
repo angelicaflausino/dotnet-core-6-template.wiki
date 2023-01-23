@@ -26,6 +26,24 @@ Preencha os seguintes campos conforme o encaminhamento de portas do seu projeto,
 
 Selecione **Configurar**
 
+## Configurar projeto Web API
 
+No appsettings.json de seu projeto adicione a seção **AzureAd**, e substitua as seguintes chaves e valores:
 
+`"AzureAd": {
+    "Instance": "https://login.microsoftonline.com/",
+    "Domain": "seudominiooutlook.onmicrosoft.com",
+    "TenantId": "<<Id do diretório>>",
+    "ClientId": "<<Id do registro do aplicativo>>",
+    "Scopes": "access_as_user",
+    "CallbackPath": "<<exemplo: /api/swagger>>"
+  },`
 
+* **Domain:** Obtenha o domínio na seção Active Directory no seu portal da Azure
+* **TenantId:** Obtenha o Id na seção Active Directory no seu portal da Azure
+* **ClientId:** É o Id do aplicativo criado no passo [[1 - Registrar o Aplicativo]]
+* **CalbackPath:** É o caminho de callback após o login
+
+No arquivo **Program.cs** adicione as configurações no ponto de entrada de sua aplicação:
+
+...
