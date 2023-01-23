@@ -26,7 +26,7 @@ Preencha os seguintes campos conforme o encaminhamento de portas do seu projeto,
 
 Selecione **Configurar**
 
-## Configurar projeto Web API
+## 2 - Configurar projeto Web API
 
 No appsettings.json de seu projeto adicione a seção **AzureAd**, e substitua as seguintes chaves e valores:
 
