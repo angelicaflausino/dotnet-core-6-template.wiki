@@ -1,4 +1,4 @@
-# Azure Active Directory para organizações
+# Configurando Azure AD para Organizações
 
 ## 1 - Registrar o Aplicativo
 
